@@ -1,16 +1,39 @@
-## Hi there 👋
+AMINE BEN MAOUAIA
 
-<!--
-**amine-benmaouia/amine-benmaouia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer
 
-Here are some ideas to get you started:
+Building production SaaS platforms,
+enterprise API integrations,
+and scalable backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+────────────────────────
+
+Backend
+
+Node.js
+Express
+REST APIs
+GraphQL
+
+Frontend
+
+React
+Next.js
+
+Infrastructure
+
+Docker
+Linux
+Redis
+
+────────────────────────
+
+Currently
+
+• Booking Engines
+
+• API Integrations
+
+• System Design
+
+• SaaS Platforms
